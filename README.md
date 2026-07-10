@@ -498,6 +498,7 @@ My Data Structures and Algorithms practice
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/samyiiitm63952/dsa-practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/samyiiitm63952/dsa-practice/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/samyiiitm63952/dsa-practice/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/samyiiitm63952/dsa-practice/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/samyiiitm63952/dsa-practice/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/samyiiitm63952/dsa-practice/tree/master/0802-find-eventual-safe-states) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/samyiiitm63952/dsa-practice/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -552,6 +553,7 @@ My Data Structures and Algorithms practice
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/samyiiitm63952/dsa-practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/samyiiitm63952/dsa-practice/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/samyiiitm63952/dsa-practice/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/samyiiitm63952/dsa-practice/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/samyiiitm63952/dsa-practice/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/samyiiitm63952/dsa-practice/tree/master/0802-find-eventual-safe-states) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/samyiiitm63952/dsa-practice/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -650,6 +652,7 @@ My Data Structures and Algorithms practice
 | [0347-top-k-frequent-elements](https://github.com/samyiiitm63952/dsa-practice/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/samyiiitm63952/dsa-practice/tree/master/0621-task-scheduler) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/samyiiitm63952/dsa-practice/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0743-network-delay-time](https://github.com/samyiiitm63952/dsa-practice/tree/master/0743-network-delay-time) |
 | [0912-sort-an-array](https://github.com/samyiiitm63952/dsa-practice/tree/master/0912-sort-an-array) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/samyiiitm63952/dsa-practice/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3691-maximum-total-subarray-value-ii](https://github.com/samyiiitm63952/dsa-practice/tree/master/3691-maximum-total-subarray-value-ii) |
@@ -802,6 +805,7 @@ My Data Structures and Algorithms practice
 | ------- |
 | [0210-course-schedule-ii](https://github.com/samyiiitm63952/dsa-practice/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/samyiiitm63952/dsa-practice/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/samyiiitm63952/dsa-practice/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/samyiiitm63952/dsa-practice/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/samyiiitm63952/dsa-practice/tree/master/0802-find-eventual-safe-states) |
 | [2685-count-the-number-of-complete-components](https://github.com/samyiiitm63952/dsa-practice/tree/master/2685-count-the-number-of-complete-components) |
@@ -811,4 +815,8 @@ My Data Structures and Algorithms practice
 | ------- |
 | [0210-course-schedule-ii](https://github.com/samyiiitm63952/dsa-practice/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/samyiiitm63952/dsa-practice/tree/master/0802-find-eventual-safe-states) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/samyiiitm63952/dsa-practice/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
