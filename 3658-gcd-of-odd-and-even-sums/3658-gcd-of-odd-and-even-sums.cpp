@@ -6,12 +6,12 @@ public:
         int odder = 1;
         int evener =0;
 
-        for(int i =0;i<=n;i++){
+        for(int i =0;i<n;i++){
             odder += 2;
             evener += 2;
             sumOdd += odder;
             sumEven += evener;
         }
-        return gcd(sumEven,sumOdd)-1;
+        return gcd(sumEven,sumOdd);
     }
 };
