@@ -34,6 +34,7 @@ My Data Structures and Algorithms practice
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/samyiiitm63952/dsa-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/samyiiitm63952/dsa-practice/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/samyiiitm63952/dsa-practice/tree/master/0179-largest-number) |
+| [0198-house-robber](https://github.com/samyiiitm63952/dsa-practice/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/samyiiitm63952/dsa-practice/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/samyiiitm63952/dsa-practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/samyiiitm63952/dsa-practice/tree/master/0229-majority-element-ii) |
@@ -161,6 +162,7 @@ My Data Structures and Algorithms practice
 | [0085-maximal-rectangle](https://github.com/samyiiitm63952/dsa-practice/tree/master/0085-maximal-rectangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/samyiiitm63952/dsa-practice/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/samyiiitm63952/dsa-practice/tree/master/0131-palindrome-partitioning) |
+| [0198-house-robber](https://github.com/samyiiitm63952/dsa-practice/tree/master/0198-house-robber) |
 | [0396-rotate-function](https://github.com/samyiiitm63952/dsa-practice/tree/master/0396-rotate-function) |
 | [0509-fibonacci-number](https://github.com/samyiiitm63952/dsa-practice/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/samyiiitm63952/dsa-practice/tree/master/0542-01-matrix) |
