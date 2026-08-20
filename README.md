@@ -40,6 +40,7 @@ My Data Structures and Algorithms practice
 | [0215-kth-largest-element-in-an-array](https://github.com/samyiiitm63952/dsa-practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/samyiiitm63952/dsa-practice/tree/master/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/samyiiitm63952/dsa-practice/tree/master/0239-sliding-window-maximum) |
+| [0300-longest-increasing-subsequence](https://github.com/samyiiitm63952/dsa-practice/tree/master/0300-longest-increasing-subsequence) |
 | [0347-top-k-frequent-elements](https://github.com/samyiiitm63952/dsa-practice/tree/master/0347-top-k-frequent-elements) |
 | [0396-rotate-function](https://github.com/samyiiitm63952/dsa-practice/tree/master/0396-rotate-function) |
 | [0435-non-overlapping-intervals](https://github.com/samyiiitm63952/dsa-practice/tree/master/0435-non-overlapping-intervals) |
@@ -143,6 +144,7 @@ My Data Structures and Algorithms practice
 | [0162-find-peak-element](https://github.com/samyiiitm63952/dsa-practice/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/samyiiitm63952/dsa-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0222-count-complete-tree-nodes](https://github.com/samyiiitm63952/dsa-practice/tree/master/0222-count-complete-tree-nodes) |
+| [0300-longest-increasing-subsequence](https://github.com/samyiiitm63952/dsa-practice/tree/master/0300-longest-increasing-subsequence) |
 | [0540-single-element-in-a-sorted-array](https://github.com/samyiiitm63952/dsa-practice/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/samyiiitm63952/dsa-practice/tree/master/0704-binary-search) |
 | [0778-swim-in-rising-water](https://github.com/samyiiitm63952/dsa-practice/tree/master/0778-swim-in-rising-water) |
@@ -167,6 +169,7 @@ My Data Structures and Algorithms practice
 | [0124-binary-tree-maximum-path-sum](https://github.com/samyiiitm63952/dsa-practice/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/samyiiitm63952/dsa-practice/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/samyiiitm63952/dsa-practice/tree/master/0198-house-robber) |
+| [0300-longest-increasing-subsequence](https://github.com/samyiiitm63952/dsa-practice/tree/master/0300-longest-increasing-subsequence) |
 | [0396-rotate-function](https://github.com/samyiiitm63952/dsa-practice/tree/master/0396-rotate-function) |
 | [0435-non-overlapping-intervals](https://github.com/samyiiitm63952/dsa-practice/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/samyiiitm63952/dsa-practice/tree/master/0509-fibonacci-number) |
@@ -889,4 +892,8 @@ My Data Structures and Algorithms practice
 |  |
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/samyiiitm63952/dsa-practice/tree/master/0583-delete-operation-for-two-strings) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/samyiiitm63952/dsa-practice/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
