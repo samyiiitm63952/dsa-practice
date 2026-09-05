@@ -132,6 +132,7 @@ My Data Structures and Algorithms practice
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/samyiiitm63952/dsa-practice/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 | [3838-weighted-word-mapping](https://github.com/samyiiitm63952/dsa-practice/tree/master/3838-weighted-word-mapping) |
 | [3903-smallest-stable-index-i](https://github.com/samyiiitm63952/dsa-practice/tree/master/3903-smallest-stable-index-i) |
+| [3904-smallest-stable-index-ii](https://github.com/samyiiitm63952/dsa-practice/tree/master/3904-smallest-stable-index-ii) |
 ## Binary Search
 |  |
 | ------- |
@@ -288,6 +289,7 @@ My Data Structures and Algorithms practice
 | [3737-count-subarrays-with-majority-element-i](https://github.com/samyiiitm63952/dsa-practice/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/samyiiitm63952/dsa-practice/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3903-smallest-stable-index-i](https://github.com/samyiiitm63952/dsa-practice/tree/master/3903-smallest-stable-index-i) |
+| [3904-smallest-stable-index-ii](https://github.com/samyiiitm63952/dsa-practice/tree/master/3904-smallest-stable-index-ii) |
 ## Sliding Window
 |  |
 | ------- |
