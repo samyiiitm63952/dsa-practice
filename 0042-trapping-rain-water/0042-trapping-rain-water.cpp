@@ -1,42 +1,37 @@
 class Solution {
 public:
     int trap(vector<int>& height) {
-
-        int left = 0;
-        int right = height.size() - 1;
+        int l = 0;
+        int r = height.size() - 1;
 
         int lmax = 0;
         int rmax = 0;
 
-        int total = 0;
+        int ans = 0;
 
-        while(left < right) {
+        while (l <= r) {
 
-            if(height[left] < height[right]) {
+            if (height[l] <= height[r]) {
 
-                if(height[left] >= lmax) {
-                    lmax = height[left];
-                }
-                else {
-                    total += lmax - height[left];
-                }
-
-                left++;
-            }
-
-            else {
-
-                if(height[right] >= rmax) {
-                    rmax = height[right];
-                }
-                else {
-                    total += rmax - height[right];
+                if (height[l] >= lmax) {
+                    lmax = height[l];
+                } else {
+                    ans += lmax - height[l];
                 }
 
-                right--;
+                l++;
+            } else {
+
+                if (height[r] >= rmax) {
+                    rmax = height[r];
+                } else {
+                    ans += rmax - height[r];
+                }
+
+                r--;
             }
         }
 
-        return total;
+        return ans;
     }
 };
