@@ -167,6 +167,7 @@ My Data Structures and Algorithms practice
 | [0022-generate-parentheses](https://github.com/samyiiitm63952/dsa-practice/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/samyiiitm63952/dsa-practice/tree/master/0042-trapping-rain-water) |
 | [0085-maximal-rectangle](https://github.com/samyiiitm63952/dsa-practice/tree/master/0085-maximal-rectangle) |
+| [0115-distinct-subsequences](https://github.com/samyiiitm63952/dsa-practice/tree/master/0115-distinct-subsequences) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/samyiiitm63952/dsa-practice/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/samyiiitm63952/dsa-practice/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/samyiiitm63952/dsa-practice/tree/master/0131-palindrome-partitioning) |
@@ -316,6 +317,7 @@ My Data Structures and Algorithms practice
 | [0058-length-of-last-word](https://github.com/samyiiitm63952/dsa-practice/tree/master/0058-length-of-last-word) |
 | [0076-minimum-window-substring](https://github.com/samyiiitm63952/dsa-practice/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/samyiiitm63952/dsa-practice/tree/master/0079-word-search) |
+| [0115-distinct-subsequences](https://github.com/samyiiitm63952/dsa-practice/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/samyiiitm63952/dsa-practice/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/samyiiitm63952/dsa-practice/tree/master/0131-palindrome-partitioning) |
 | [0179-largest-number](https://github.com/samyiiitm63952/dsa-practice/tree/master/0179-largest-number) |
