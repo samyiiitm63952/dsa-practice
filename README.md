@@ -55,6 +55,7 @@ My Data Structures and Algorithms practice
 | [0733-flood-fill](https://github.com/samyiiitm63952/dsa-practice/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/samyiiitm63952/dsa-practice/tree/master/0735-asteroid-collision) |
 | [0778-swim-in-rising-water](https://github.com/samyiiitm63952/dsa-practice/tree/master/0778-swim-in-rising-water) |
+| [0835-image-overlap](https://github.com/samyiiitm63952/dsa-practice/tree/master/0835-image-overlap) |
 | [0874-walking-robot-simulation](https://github.com/samyiiitm63952/dsa-practice/tree/master/0874-walking-robot-simulation) |
 | [0904-fruit-into-baskets](https://github.com/samyiiitm63952/dsa-practice/tree/master/0904-fruit-into-baskets) |
 | [0907-sum-of-subarray-minimums](https://github.com/samyiiitm63952/dsa-practice/tree/master/0907-sum-of-subarray-minimums) |
@@ -625,6 +626,7 @@ My Data Structures and Algorithms practice
 | [0542-01-matrix](https://github.com/samyiiitm63952/dsa-practice/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/samyiiitm63952/dsa-practice/tree/master/0733-flood-fill) |
 | [0778-swim-in-rising-water](https://github.com/samyiiitm63952/dsa-practice/tree/master/0778-swim-in-rising-water) |
+| [0835-image-overlap](https://github.com/samyiiitm63952/dsa-practice/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/samyiiitm63952/dsa-practice/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/samyiiitm63952/dsa-practice/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/samyiiitm63952/dsa-practice/tree/master/1091-shortest-path-in-binary-matrix) |
