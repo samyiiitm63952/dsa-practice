@@ -377,6 +377,7 @@ My Data Structures and Algorithms practice
 | [0396-rotate-function](https://github.com/samyiiitm63952/dsa-practice/tree/master/0396-rotate-function) |
 | [0509-fibonacci-number](https://github.com/samyiiitm63952/dsa-practice/tree/master/0509-fibonacci-number) |
 | [0788-rotated-digits](https://github.com/samyiiitm63952/dsa-practice/tree/master/0788-rotated-digits) |
+| [0836-rectangle-overlap](https://github.com/samyiiitm63952/dsa-practice/tree/master/0836-rectangle-overlap) |
 | [1006-clumsy-factorial](https://github.com/samyiiitm63952/dsa-practice/tree/master/1006-clumsy-factorial) |
 | [1248-count-number-of-nice-subarrays](https://github.com/samyiiitm63952/dsa-practice/tree/master/1248-count-number-of-nice-subarrays) |
 | [1510-stone-game-iv](https://github.com/samyiiitm63952/dsa-practice/tree/master/1510-stone-game-iv) |
@@ -579,6 +580,7 @@ My Data Structures and Algorithms practice
 ## Geometry
 |  |
 | ------- |
+| [0836-rectangle-overlap](https://github.com/samyiiitm63952/dsa-practice/tree/master/0836-rectangle-overlap) |
 | [3464-maximize-the-distance-between-points-on-a-square](https://github.com/samyiiitm63952/dsa-practice/tree/master/3464-maximize-the-distance-between-points-on-a-square) |
 ## Breadth-First Search
 |  |
