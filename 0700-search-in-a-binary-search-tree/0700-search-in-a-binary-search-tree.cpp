@@ -12,20 +12,21 @@
 class Solution {
 public:
     TreeNode* searchBST(TreeNode* root, int val) {
-        TreeNode* temp = root;
-        TreeNode* ans = NULL;
-        while(root!=NULL){
-            if(root->val==val){
-                ans = root;
-                break;
+        queue<TreeNode*>q;
+        q.push(root);
+        while(!q.empty()){
+            TreeNode* node = q.front();
+            q.pop();
+            if(node->val == val){
+                return node;
             }
-            else if(root->val>val){
-                root=root->left;
+            if(node->val >val){
+                if(node->left)q.push(node->left);
             }
-            else{
-                root=root->right;
+            if(node-> val <val){
+                if(node->right)q.push(node->right);
             }
         }
-        return ans;
+        return NULL;
     }
 };
