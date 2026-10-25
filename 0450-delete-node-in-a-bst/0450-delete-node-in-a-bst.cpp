@@ -6,54 +6,71 @@
  *     TreeNode *right;
  *     TreeNode() : val(0), left(nullptr), right(nullptr) {}
  *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
- *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
+ *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left),
+ * right(right) {}
  * };
  */
 class Solution {
 public:
-    TreeNode* deleteNode(TreeNode* root, int key) {
-        if(root==NULL)return NULL;
-        if(root->val ==key)return helper(root);
-        TreeNode* temp = root;
-        while(root!=NULL){
-            if(root->val>key){
-                if(root->left!=NULL && root->left->val==key){
-                    root->left = helper(root->left);
-                    break;
-                }
-                else{
-                    root = root->left;
-                }
-            }
-            else{
-                if(root->right!=NULL && root->right->val==key){
-                    root->right = helper(root->right);
-                    break;
-                }
-                else{
-                    root=root->right;
-                }
-            }
-         
+    TreeNode* fml(TreeNode* root) {
+        while (root->left) {
+            root = root->left;
         }
-           return temp;
+        return root;
     }
 
-
-    TreeNode* helper(TreeNode* root){
-        if(root->left==NULL){
+    TreeNode* helper(TreeNode* root) {
+        if (!root->left && !root->right) {
+            delete root;
+            return NULL;
+        }
+        if (!root->left) {
             return root->right;
         }
-        if(root->right==NULL){
+        if (!root->right) {
             return root->left;
         }
-        TreeNode* rightChild = root->right;
-        TreeNode* lastRight = findright(root->left);
-        lastRight->right = rightChild;
-        return root->left; 
+             TreeNode* rmostleft = fml(root->right);
+        rmostleft->left = root->left;
+
+        TreeNode* newRoot = root->right;
+        delete root;
+        return newRoot;
     }
-    TreeNode* findright(TreeNode* root){
-        if(root->right==NULL)return root;
-        return findright(root->right);
+
+    TreeNode* deleteNode(TreeNode* root, int key) {
+        if (!root) {
+            return NULL;
+        }
+
+        TreeNode* curr = root;
+        if (curr->val == key) {
+            return helper(curr);
+        }
+        while (curr) {
+            if (curr->val > key) {
+
+                if (curr->left && curr->left->val == key) {
+                    curr->left = helper(curr->left);
+                    break;
+                } else if (curr->left) {
+                    curr = curr->left;
+                }
+                else {
+                    break;
+                }
+            } else {
+                if (curr->right && curr->right->val == key) {
+                    curr->right = helper(curr->right);
+                    break;
+                } else if (curr->right) {
+                    curr = curr->right;
+                }
+                else {
+                    break;
+                }
+            }
+        }
+        return root;
     }
 };
