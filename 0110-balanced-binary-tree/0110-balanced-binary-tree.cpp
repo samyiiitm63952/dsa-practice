@@ -11,29 +11,29 @@
  */
 class Solution {
 public:
-    int height (TreeNode* root){
+    int solver(TreeNode* root){
         if(!root){
             return 0;
         }
-        return 1+max(height(root->left),height(root->right));
+        int lh = solver(root->left);
+        if(lh==-1){
+            return -1;
+        }
+        int rh = solver(root->right);
+        if(rh==-1){
+            return -1;
+        }
+        if(abs(lh-rh)>1){
+            return -1;
+        }
+        return 1+max(lh,rh);
     }
 
     bool isBalanced(TreeNode* root) {
-        if(!root){
-            return true;
+        if(solver(root)==-1){
+            return false;
         }
-        int lhigh = height(root->left);
-        int rhigh = height(root->right);
-        bool lbal = isBalanced(root->left);
-        bool rbal = isBalanced(root->right);
-        
-        return abs(lhigh-rhigh)<2 && lbal && rbal;
+        return true;
+
     }
-}; 
-
-
-
-
-
-
-
+};
