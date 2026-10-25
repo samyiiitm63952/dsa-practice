@@ -32,10 +32,8 @@ public:
         }
              TreeNode* rmostleft = fml(root->right);
         rmostleft->left = root->left;
-
-        TreeNode* newRoot = root->right;
-        delete root;
-        return newRoot;
+    
+        return root->right;
     }
 
     TreeNode* deleteNode(TreeNode* root, int key) {
