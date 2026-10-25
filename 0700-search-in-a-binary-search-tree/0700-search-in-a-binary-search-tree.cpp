@@ -12,19 +12,15 @@
 class Solution {
 public:
     TreeNode* searchBST(TreeNode* root, int val) {
-        queue<TreeNode*>q;
-        q.push(root);
-        while(!q.empty()){
-            TreeNode* node = q.front();
-            q.pop();
-            if(node->val == val){
-                return node;
+        while(root){
+            if(root->val == val){
+                return root;
             }
-            if(node->val >val){
-                if(node->left)q.push(node->left);
+            if(root->val > val){
+                root =root->left;
             }
-            if(node-> val <val){
-                if(node->right)q.push(node->right);
+            else{
+                root= root->right;
             }
         }
         return NULL;
