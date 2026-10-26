@@ -3,39 +3,42 @@ public:
     vector<vector<int>> updateMatrix(vector<vector<int>>& mat) {
         int n = mat.size();
         int m = mat[0].size();
-        int delrow[] = {-1,0,1,0};
-        int delcol[] = {0,1,0,-1};
-        vector<vector<bool>>vis(n,vector<bool>(m,false));
-        vector<vector<int>>distance(n,vector<int>(m,0));
-        int level = 0;
-        queue<pair<pair<int,int>,int>>q;
-        for(int i = 0;i<mat.size();i++){
-            for(int j = 0;j<mat[0].size();j++){
-                if(mat[i][j]==0){
-                    q.push({{i,j},level});
-                    vis[i][j]= true;
-                    distance[i][j]=0;
+        vector<vector<int>>vis(n,vector<int>(m));
+        queue<pair<int,pair<int,int>>>q;
+          vector<vector<int>>ans(n,vector<int>(m));
+        for(int i =0;i<n;i++){
+            for(int j =0;j<m ;j++){
+                if(mat[i][j] == 0 ){
+                    q.push({0,{i,j}});
+                    ans[i][j] =0;
+                    vis[i][j] =1;
                 }
             }
         }
+      vector<int>dr ={-1,0,1,0};
+      vector<int>dc = {0,1,0,-1};
         while(!q.empty()){
-            auto curr = q.front().first;
-            int curlevel = q.front().second;
-
+            int dist = q.front().first;
+            int row = q.front().second.first;
+            int col = q.front().second.second;
             q.pop();
-
             for(int i =0;i<4;i++){
-                int nrow= curr.first + delrow[i];
-                int ncol = curr.second + delcol[i];
-
-                if(nrow>=0 && nrow < n && ncol>= 0 && ncol <m && !vis[nrow][ncol]){
-                    vis[nrow][ncol]=true;
-                    distance[nrow][ncol]= curlevel+1;
-                    q.push({{nrow,ncol},curlevel+1});
+                int nr = row + dr[i];
+                int nc = col + dc[i];
+                if(nr >=0 && nr <n && nc  >=0 && nc <m && !vis[nr][nc]){
+                    if(mat[nr][nc] ==0){
+                        q.push({0,{nr,nc}});
+                        vis[nr][nc] =1;
+                        ans[nr][nc] = 0;
+                    }
+                    else if(mat[nr][nc] == 1){
+                        q.push({dist+1,{nr,nc}});
+                        vis[nr][nc] =1;
+                        ans[nr][nc] = dist+1;
+                    }
                 }
             }
-
         }
-        return distance;
+        return ans;
     }
 };
