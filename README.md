@@ -19,6 +19,7 @@ My Data Structures and Algorithms practice
 | [0047-permutations-ii](https://github.com/samyiiitm63952/dsa-practice/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/samyiiitm63952/dsa-practice/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/samyiiitm63952/dsa-practice/tree/master/0051-n-queens) |
+| [0056-merge-intervals](https://github.com/samyiiitm63952/dsa-practice/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/samyiiitm63952/dsa-practice/tree/master/0057-insert-interval) |
 | [0078-subsets](https://github.com/samyiiitm63952/dsa-practice/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/samyiiitm63952/dsa-practice/tree/master/0079-word-search) |
@@ -209,6 +210,7 @@ My Data Structures and Algorithms practice
 | ------- |
 | [0015-3sum](https://github.com/samyiiitm63952/dsa-practice/tree/master/0015-3sum) |
 | [0047-permutations-ii](https://github.com/samyiiitm63952/dsa-practice/tree/master/0047-permutations-ii) |
+| [0056-merge-intervals](https://github.com/samyiiitm63952/dsa-practice/tree/master/0056-merge-intervals) |
 | [0169-majority-element](https://github.com/samyiiitm63952/dsa-practice/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/samyiiitm63952/dsa-practice/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/samyiiitm63952/dsa-practice/tree/master/0215-kth-largest-element-in-an-array) |
@@ -937,4 +939,8 @@ My Data Structures and Algorithms practice
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/samyiiitm63952/dsa-practice/tree/master/0300-longest-increasing-subsequence) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/samyiiitm63952/dsa-practice/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
