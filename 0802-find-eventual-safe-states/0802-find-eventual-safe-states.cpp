@@ -1,30 +1,33 @@
 class Solution {
 public:
     vector<int> eventualSafeNodes(vector<vector<int>>& graph) {
-        vector<vector<int>>radj(graph.size());
+        vector<vector<int>>rgraph(graph.size());
         vector<int>indegree(graph.size(),0);
         for(int i =0;i<graph.size();i++){
-            for(auto it:graph[i]){
-                radj[it].push_back(i);
+            for(int it:graph[i]){
+                rgraph[it].push_back(i);
                 indegree[i]++;
             }
         }
         queue<int>q;
-        for(int i=0;i<graph.size();i++){
-            if(indegree[i]==0)q.push(i);
-        }
-        vector<int>safenodes;
-        while(!q.empty()){
-            int node= q.front();
-            q.pop();
-            safenodes.push_back(node);
-            for(auto it:radj[node]){
-                indegree[it]--;
-                if(indegree[it]==0)q.push(it);
-
+        for(int i =0;i<rgraph.size();i++){
+            if(!indegree[i]){
+                q.push(i);
             }
         }
-        sort(safenodes.begin(),safenodes.end());
-    return safenodes;
+        vector<int>ans;
+        while(!q.empty()){
+            int node = q.front();
+            q.pop();
+            ans.push_back(node);
+            for(auto nei:rgraph[node]){
+                indegree[nei]--;
+                if(!indegree[nei]){
+                    q.push(nei);
+                }
+            }
+        }
+        sort(ans.begin(),ans.end());
+        return ans;
     }
 };
