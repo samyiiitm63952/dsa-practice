@@ -952,4 +952,12 @@ My Data Structures and Algorithms practice
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/samyiiitm63952/dsa-practice/tree/master/0056-merge-intervals) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/samyiiitm63952/dsa-practice/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/samyiiitm63952/dsa-practice/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->
