@@ -1,17 +1,18 @@
 class Solution {
 public:
     long long subArrayRanges(vector<int>& nums) {
-        long long sum =0;
-       
-        for(int i=0;i<nums.size();i++){
-             int smallest=INT_MAX;
-            int largest=INT_MIN;
-            for(int j=i;j<nums.size();j++){
-                smallest =min(smallest,nums[j]);
-                largest = max(largest,nums[j]);
-                sum += (largest-smallest);
+        int n = int(nums.size());
+        long long answer = 0;
+
+        for (int left = 0; left < n; ++left) {
+            int minVal = nums[left], maxVal = nums[left];
+            for (int right = left; right < n; ++right) {
+                maxVal = max(maxVal, nums[right]);
+                minVal = min(minVal, nums[right]);
+                answer += maxVal - minVal;
             }
         }
-        return sum;
+
+        return answer;
     }
 };
