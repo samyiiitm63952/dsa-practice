@@ -55,6 +55,7 @@ My Data Structures and Algorithms practice
 | [0560-subarray-sum-equals-k](https://github.com/samyiiitm63952/dsa-practice/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/samyiiitm63952/dsa-practice/tree/master/0621-task-scheduler) |
 | [0704-binary-search](https://github.com/samyiiitm63952/dsa-practice/tree/master/0704-binary-search) |
+| [0721-accounts-merge](https://github.com/samyiiitm63952/dsa-practice/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/samyiiitm63952/dsa-practice/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/samyiiitm63952/dsa-practice/tree/master/0735-asteroid-collision) |
 | [0778-swim-in-rising-water](https://github.com/samyiiitm63952/dsa-practice/tree/master/0778-swim-in-rising-water) |
@@ -232,6 +233,7 @@ My Data Structures and Algorithms practice
 | [0435-non-overlapping-intervals](https://github.com/samyiiitm63952/dsa-practice/tree/master/0435-non-overlapping-intervals) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/samyiiitm63952/dsa-practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0621-task-scheduler](https://github.com/samyiiitm63952/dsa-practice/tree/master/0621-task-scheduler) |
+| [0721-accounts-merge](https://github.com/samyiiitm63952/dsa-practice/tree/master/0721-accounts-merge) |
 | [0912-sort-an-array](https://github.com/samyiiitm63952/dsa-practice/tree/master/0912-sort-an-array) |
 | [1288-remove-covered-intervals](https://github.com/samyiiitm63952/dsa-practice/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/samyiiitm63952/dsa-practice/tree/master/1331-rank-transform-of-an-array) |
@@ -269,6 +271,7 @@ My Data Structures and Algorithms practice
 | [0560-subarray-sum-equals-k](https://github.com/samyiiitm63952/dsa-practice/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/samyiiitm63952/dsa-practice/tree/master/0621-task-scheduler) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/samyiiitm63952/dsa-practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0721-accounts-merge](https://github.com/samyiiitm63952/dsa-practice/tree/master/0721-accounts-merge) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/samyiiitm63952/dsa-practice/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0874-walking-robot-simulation](https://github.com/samyiiitm63952/dsa-practice/tree/master/0874-walking-robot-simulation) |
 | [0904-fruit-into-baskets](https://github.com/samyiiitm63952/dsa-practice/tree/master/0904-fruit-into-baskets) |
@@ -360,6 +363,7 @@ My Data Structures and Algorithms practice
 | [0424-longest-repeating-character-replacement](https://github.com/samyiiitm63952/dsa-practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0583-delete-operation-for-two-strings](https://github.com/samyiiitm63952/dsa-practice/tree/master/0583-delete-operation-for-two-strings) |
 | [0657-robot-return-to-origin](https://github.com/samyiiitm63952/dsa-practice/tree/master/0657-robot-return-to-origin) |
+| [0721-accounts-merge](https://github.com/samyiiitm63952/dsa-practice/tree/master/0721-accounts-merge) |
 | [0796-rotate-string](https://github.com/samyiiitm63952/dsa-practice/tree/master/0796-rotate-string) |
 | [1189-maximum-number-of-balloons](https://github.com/samyiiitm63952/dsa-practice/tree/master/1189-maximum-number-of-balloons) |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/samyiiitm63952/dsa-practice/tree/master/1320-minimum-distance-to-type-a-word-using-two-fingers) |
@@ -588,6 +592,7 @@ My Data Structures and Algorithms practice
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/samyiiitm63952/dsa-practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/samyiiitm63952/dsa-practice/tree/master/0662-maximum-width-of-binary-tree) |
 | [0684-redundant-connection](https://github.com/samyiiitm63952/dsa-practice/tree/master/0684-redundant-connection) |
+| [0721-accounts-merge](https://github.com/samyiiitm63952/dsa-practice/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/samyiiitm63952/dsa-practice/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/samyiiitm63952/dsa-practice/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/samyiiitm63952/dsa-practice/tree/master/0778-swim-in-rising-water) |
@@ -613,6 +618,7 @@ My Data Structures and Algorithms practice
 | [0200-number-of-islands](https://github.com/samyiiitm63952/dsa-practice/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/samyiiitm63952/dsa-practice/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/samyiiitm63952/dsa-practice/tree/master/0684-redundant-connection) |
+| [0721-accounts-merge](https://github.com/samyiiitm63952/dsa-practice/tree/master/0721-accounts-merge) |
 | [0778-swim-in-rising-water](https://github.com/samyiiitm63952/dsa-practice/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/samyiiitm63952/dsa-practice/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/samyiiitm63952/dsa-practice/tree/master/1020-number-of-enclaves) |
@@ -652,6 +658,7 @@ My Data Structures and Algorithms practice
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/samyiiitm63952/dsa-practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/samyiiitm63952/dsa-practice/tree/master/0662-maximum-width-of-binary-tree) |
 | [0684-redundant-connection](https://github.com/samyiiitm63952/dsa-practice/tree/master/0684-redundant-connection) |
+| [0721-accounts-merge](https://github.com/samyiiitm63952/dsa-practice/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/samyiiitm63952/dsa-practice/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/samyiiitm63952/dsa-practice/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/samyiiitm63952/dsa-practice/tree/master/0778-swim-in-rising-water) |
