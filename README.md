@@ -419,6 +419,7 @@ My Data Structures and Algorithms practice
 | [0048-rotate-image](https://github.com/samyiiitm63952/dsa-practice/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/samyiiitm63952/dsa-practice/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/samyiiitm63952/dsa-practice/tree/master/0069-sqrtx) |
+| [0319-bulb-switcher](https://github.com/samyiiitm63952/dsa-practice/tree/master/0319-bulb-switcher) |
 | [0396-rotate-function](https://github.com/samyiiitm63952/dsa-practice/tree/master/0396-rotate-function) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/samyiiitm63952/dsa-practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/samyiiitm63952/dsa-practice/tree/master/0509-fibonacci-number) |
@@ -1024,4 +1025,8 @@ My Data Structures and Algorithms practice
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/samyiiitm63952/dsa-practice/tree/master/3934-smallest-unique-subarray) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/samyiiitm63952/dsa-practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
