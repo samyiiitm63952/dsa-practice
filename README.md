@@ -423,6 +423,7 @@ My Data Structures and Algorithms practice
 | [0396-rotate-function](https://github.com/samyiiitm63952/dsa-practice/tree/master/0396-rotate-function) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/samyiiitm63952/dsa-practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/samyiiitm63952/dsa-practice/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/samyiiitm63952/dsa-practice/tree/master/0672-bulb-switcher-ii) |
 | [0788-rotated-digits](https://github.com/samyiiitm63952/dsa-practice/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/samyiiitm63952/dsa-practice/tree/master/0836-rectangle-overlap) |
 | [1006-clumsy-factorial](https://github.com/samyiiitm63952/dsa-practice/tree/master/1006-clumsy-factorial) |
@@ -563,6 +564,7 @@ My Data Structures and Algorithms practice
 | [0078-subsets](https://github.com/samyiiitm63952/dsa-practice/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/samyiiitm63952/dsa-practice/tree/master/0090-subsets-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/samyiiitm63952/dsa-practice/tree/master/0222-count-complete-tree-nodes) |
+| [0672-bulb-switcher-ii](https://github.com/samyiiitm63952/dsa-practice/tree/master/0672-bulb-switcher-ii) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/samyiiitm63952/dsa-practice/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/samyiiitm63952/dsa-practice/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/samyiiitm63952/dsa-practice/tree/master/3534-path-existence-queries-in-a-graph-ii) |
@@ -599,6 +601,7 @@ My Data Structures and Algorithms practice
 | [0547-number-of-provinces](https://github.com/samyiiitm63952/dsa-practice/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/samyiiitm63952/dsa-practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/samyiiitm63952/dsa-practice/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/samyiiitm63952/dsa-practice/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/samyiiitm63952/dsa-practice/tree/master/0684-redundant-connection) |
 | [0721-accounts-merge](https://github.com/samyiiitm63952/dsa-practice/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/samyiiitm63952/dsa-practice/tree/master/0733-flood-fill) |
@@ -667,6 +670,7 @@ My Data Structures and Algorithms practice
 | [0547-number-of-provinces](https://github.com/samyiiitm63952/dsa-practice/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/samyiiitm63952/dsa-practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/samyiiitm63952/dsa-practice/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/samyiiitm63952/dsa-practice/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/samyiiitm63952/dsa-practice/tree/master/0684-redundant-connection) |
 | [0721-accounts-merge](https://github.com/samyiiitm63952/dsa-practice/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/samyiiitm63952/dsa-practice/tree/master/0733-flood-fill) |
